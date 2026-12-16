@@ -1,0 +1,25 @@
+{
+  "mode": "personal_noncommercial",
+  "accepted": 169446,
+  "rejected": 17554,
+  "licenses": {
+    "CC-BY-4.0": 23165,
+    "MIT": 86674,
+    "NVD_TERMS": 27012,
+    "CISA Known Exploited Vulnerabilities catalog - U.S. Government work (public domain)": 3452,
+    "CWE_TERMS": 125,
+    "MITRE ATT&CK - terms of use (free for defensive use; see attack.mitre.org)": 14572,
+    "CAPEC (MITRE) - free to use with attribution; capec.mitre.org": 2211,
+    "ATTACK_TERMS": 706,
+    "arXiv perpetual non-exclusive licence": 4205,
+    "MITRE ATLAS - terms of use (free for defensive use; see atlas.mitre.org)": 377,
+    "Apache-2.0": 1856,
+    "U.S. Government work - public domain": 200,
+    "IETF Trust - RFCs are freely usable": 246,
+    "Curated by the HolyCyber project; cites public preprints": 52,
+    "CC-BY-NC-SA-4.0": 1763,
+    "CWE (MITRE) - free to use with attribution; cwe.mitre.org": 1788,
+    "CC BY-SA 4.0 (OWASP Cheat Sheet Series)": 82,
+    "RESEARCH-SOURCE-MIXED": 960
+  }
+}

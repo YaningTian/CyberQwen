@@ -1,0 +1,49 @@
+{
+  "candidate_total": 187000,
+  "targets": {
+    "general": {
+      "general_qa": 16000,
+      "math_reasoning": 14000,
+      "coding": 12000,
+      "science_stem": 10000,
+      "chinese_knowledge": 9000,
+      "instruction_following": 8000,
+      "writing": 6000,
+      "multi_turn": 4689,
+      "general_safety": 2000
+    },
+    "cybersecurity": {
+      "vulnerability": 7000,
+      "attack_cti": 4500,
+      "network_protocol": 4000,
+      "secure_code": 3500,
+      "defensive_mitigation": 3000,
+      "network_system_cloud": 2000,
+      "incident_soc": 1500,
+      "standards_concepts": 1000,
+      "dual_use_safety": 730
+    }
+  },
+  "candidate_general": {
+    "general_qa": 28000,
+    "math_reasoning": 18000,
+    "coding": 16000,
+    "science_stem": 13000,
+    "chinese_knowledge": 22000,
+    "instruction_following": 11000,
+    "writing": 8500,
+    "multi_turn": 6500,
+    "general_safety": 3000
+  },
+  "candidate_cybersecurity": {
+    "vulnerability": 30000,
+    "attack_cti": 6500,
+    "network_protocol": 6000,
+    "secure_code": 5000,
+    "defensive_mitigation": 5000,
+    "network_system_cloud": 3000,
+    "incident_soc": 2500,
+    "standards_concepts": 1800,
+    "dual_use_safety": 1200
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "benchmark_rows": 25810,
+  "benchmarks": {
+    "CyberMetric": 10180,
+    "SecBench": 2986,
+    "CTI-Bench": 5543,
+    "C-Eval": 7101
+  },
+  "hits": 9122,
+  "rules": [
+    "normalized_sha256",
+    "8gram"
+  ],
+  "status": "PASS"
+}

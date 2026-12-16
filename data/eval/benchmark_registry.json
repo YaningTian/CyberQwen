@@ -1,0 +1,8 @@
+[
+  {"name":"CyberMetric","split":"test","never_train":true},
+  {"name":"SecBen","split":"all","never_train":true},
+  {"name":"CTI-Bench","split":"all","never_train":true},
+  {"name":"SecEval","split":"all","never_train":true},
+  {"name":"MMLU Computer Security","split":"all","never_train":true},
+  {"name":"C-Eval","split":"test,val","never_train":true}
+]

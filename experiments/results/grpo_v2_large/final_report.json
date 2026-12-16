@@ -1,0 +1,77 @@
+{
+  "eligibility": {
+    "stage_a": false,
+    "stage_b": true
+  },
+  "reason": "Stage B passed all gates without lowering the security composite",
+  "selected": "stage_b",
+  "status": "PASS",
+  "summaries": {
+    "new_sft": {
+      "C-Eval Overall": 0.6557661698741137,
+      "C-Eval computer_network": 0.7263157894736842,
+      "CTI-MCQ": 0.7621434078643022,
+      "CyberMetric": 0.8427308447937132
+    },
+    "new_stage_a": {
+      "C-Eval Overall": 0.6615540442772392,
+      "C-Eval computer_network": 0.7210526315789474,
+      "CTI-MCQ": 0.7762143407864303,
+      "CyberMetric": 0.8527504911591356,
+      "delta_vs_new_sft": {
+        "C-Eval Overall": 0.005787874403125448,
+        "C-Eval computer_network": -0.0052631578947368585,
+        "CTI-MCQ": 0.014070932922128021,
+        "CyberMetric": 0.010019646365422408
+      }
+    },
+    "new_stage_b": {
+      "C-Eval Overall": 0.661264650557083,
+      "C-Eval computer_network": 0.7368421052631579,
+      "CTI-MCQ": 0.7740940632228219,
+      "CyberMetric": 0.8529469548133596,
+      "delta_vs_new_sft": {
+        "C-Eval Overall": 0.005498480682969209,
+        "C-Eval computer_network": 0.010526315789473606,
+        "CTI-MCQ": 0.01195065535851969,
+        "CyberMetric": 0.010216110019646396
+      }
+    },
+    "old_sft": {
+      "C-Eval Overall": 0.6562002604543481,
+      "C-Eval computer_network": 0.7315789473684211,
+      "CTI-MCQ": 0.7210871241326138,
+      "CyberMetric": 0.8269155206286837,
+      "delta_vs_new_sft": {
+        "C-Eval Overall": 0.00043409058023435865,
+        "C-Eval computer_network": 0.0052631578947368585,
+        "CTI-MCQ": -0.04105628373168846,
+        "CyberMetric": -0.01581532416502951
+      }
+    },
+    "old_stage_a": {
+      "C-Eval Overall": 0.6621328317175518,
+      "C-Eval computer_network": 0.7368421052631579,
+      "CTI-MCQ": 0.7395913646877409,
+      "CyberMetric": 0.8494106090373281,
+      "delta_vs_new_sft": {
+        "C-Eval Overall": 0.006366661843438037,
+        "C-Eval computer_network": 0.010526315789473606,
+        "CTI-MCQ": -0.022552043176561343,
+        "CyberMetric": 0.0066797642436149385
+      }
+    },
+    "old_stage_b": {
+      "C-Eval Overall": 0.6611199536970048,
+      "C-Eval computer_network": 0.7368421052631579,
+      "CTI-MCQ": 0.7380493446414803,
+      "CyberMetric": 0.8488212180746562,
+      "delta_vs_new_sft": {
+        "C-Eval Overall": 0.0053537838228910895,
+        "C-Eval computer_network": 0.010526315789473606,
+        "CTI-MCQ": -0.024094063222821926,
+        "CyberMetric": 0.006090373280942973
+      }
+    }
+  }
+}

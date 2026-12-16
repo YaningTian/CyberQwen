@@ -1,0 +1,5 @@
+{
+  "general_sft": {"general_qa":16000,"math_reasoning":14000,"coding":12000,"science_stem":10000,"chinese_knowledge":9000,"instruction_following":8000,"writing":6000,"multi_turn":4689,"general_safety":2000},
+  "cybersecurity_sft": {"vulnerability":7000,"attack_cti":4500,"network_protocol":4000,"secure_code":3500,"defensive_mitigation":3000,"network_system_cloud":2000,"incident_soc":1500,"standards_concepts":1000,"dual_use_safety":730},
+  "dpo": {"cwe_cve":22000,"attack_cti":16000,"secure_code":24000,"mitigation":15000,"incident_soc":10000,"security_knowledge":8000,"safety":8000,"hard_negative":5919}
+}

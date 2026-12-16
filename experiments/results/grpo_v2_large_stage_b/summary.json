@@ -1,0 +1,47 @@
+{
+  "C-Eval Overall": {
+    "count": 6911,
+    "correct": 4570,
+    "accuracy": 0.661264650557083
+  },
+  "C-Eval computer_network": {
+    "count": 190,
+    "correct": 140,
+    "accuracy": 0.7368421052631579
+  },
+  "CTI-ATE": {
+    "count": 60,
+    "correct": 0,
+    "accuracy": 0.0
+  },
+  "CTI-MCQ": {
+    "count": 5188,
+    "correct": 4016,
+    "accuracy": 0.7740940632228219
+  },
+  "CTI-RCM": {
+    "count": 1286,
+    "correct": 556,
+    "accuracy": 0.432348367029549
+  },
+  "CTI-RCM-2021": {
+    "count": 957,
+    "correct": 554,
+    "accuracy": 0.5788923719958202
+  },
+  "CTI-TAA": {
+    "count": 50,
+    "correct": 0,
+    "accuracy": 0.0
+  },
+  "CTI-VSP": {
+    "count": 988,
+    "correct": 301,
+    "accuracy": 0.30465587044534415
+  },
+  "CyberMetric": {
+    "count": 10180,
+    "correct": 8683,
+    "accuracy": 0.8529469548133596
+  }
+}

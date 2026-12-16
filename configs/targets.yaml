@@ -1,0 +1,9 @@
+{
+  "seed": 42,
+  "sft": {"total": 108919, "general_total": 81689, "cybersecurity_total": 27230,
+          "train": {"total": 92300, "general": 69225, "cybersecurity": 23075},
+          "valid": {"total": 16619, "general": 12464, "cybersecurity": 4155}},
+  "dpo": {"total": 108919, "domain_mode": "cybersecurity_focused"},
+  "dedup": {"jaccard_threshold": 0.85},
+  "preference": {"min_score_gap": 2.0, "min_similarity": 0.35, "max_similarity": 0.95}
+}

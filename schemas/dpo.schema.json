@@ -1,0 +1,1 @@
+{"type":"object","required":["id","prompt","chosen","rejected","metadata"],"properties":{"prompt":{"type":"array"},"chosen":{"type":"string"},"rejected":{"type":"string"},"metadata":{"type":"object","required":["verifier","rejection_type","chosen_score","rejected_score","prompt_hash"]}}}

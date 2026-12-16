@@ -1,0 +1,6 @@
+{
+  "mode": "personal_noncommercial",
+  "allow": ["Apache-2.0","MIT","CC-BY-4.0","CC-BY-NC-SA-4.0","NVD_TERMS","CWE_TERMS","ATTACK_TERMS","CAPEC_TERMS","OTHER-PER-ROW","RESEARCH-SOURCE-MIXED"],
+  "require_attribution": ["CC-BY-4.0","CC-BY-NC-SA-4.0"],
+  "noncommercial_only": ["CC-BY-NC-SA-4.0"]
+}

@@ -1,0 +1,63 @@
+{
+  "ablation_family_counts": {
+    "attack": 384,
+    "cwe": 800,
+    "mcq_cvss": 640,
+    "safety": 192,
+    "severity": 384
+  },
+  "benchmark_training_rows": 0,
+  "checksums": {
+    "ablation_train.jsonl": "37754138401a2445988e4ae22fac4961bbca25242df22f496081f9cb01510003",
+    "all.jsonl": "6d4f4c4ff672fb49731b91894d099c9a3f34baf1d7090db2880049efca61e972",
+    "stage_a_dev.jsonl": "bc2000bae5fa69273ae3942b8a7c65d39fe0cd3a99208f24dd0c1c229b00ef83",
+    "stage_a_train.jsonl": "1d77435e77b5a28a41bc6c7e2336c523c2a8409b549e54a0fbf369f07b12789c",
+    "stage_b_dev.jsonl": "90140e00fca4d15e35cd86a648ab261710b143fce2c9e93c67eaf9dede78a198",
+    "stage_b_train.jsonl": "784e7177862f8816e945d8dd133ab5857c24162b548088d3c9b70e27d87dddfb"
+  },
+  "family_counts": {
+    "attack": 2400,
+    "cwe": 5000,
+    "mcq_cvss": 4000,
+    "mitigation_soc": 2000,
+    "safety": 1200,
+    "secure_code": 3000,
+    "severity": 2400
+  },
+  "hyvd_label_audit": {
+    "sft_false.json": {
+      "excluded_duplicate": 22,
+      "excluded_invalid": 3,
+      "raw": 6522,
+      "selected": 1500,
+      "valid_unique": 6497
+    },
+    "sft_true.json": {
+      "excluded_duplicate": 109,
+      "excluded_invalid": 139,
+      "raw": 2828,
+      "selected": 1500,
+      "valid_unique": 2580
+    }
+  },
+  "notes": [
+    "No benchmark split is used for training.",
+    "HyVD code tasks are static JSON verification and are not represented as executable tests."
+  ],
+  "reward_version": "cyber_reward_v2.1.0",
+  "schema_version": "grpo_v2.0.0",
+  "secure_code_verifier_modes": {
+    "executable": 0,
+    "static_analysis_json": 3000
+  },
+  "seed": 42,
+  "split_counts": {
+    "ablation_train.jsonl": 2400,
+    "all.jsonl": 20000,
+    "stage_a_dev.jsonl": 779,
+    "stage_a_train.jsonl": 14221,
+    "stage_b_dev.jsonl": 250,
+    "stage_b_train.jsonl": 4750
+  },
+  "total": 20000
+}

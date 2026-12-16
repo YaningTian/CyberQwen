@@ -1,0 +1,21 @@
+{
+  "dataset_name": "CyberQwen-v1",
+  "version": "1.0.0",
+  "created_at": "2026-11-02T09:02:08+00:00",
+  "seed": 42,
+  "sft": {
+    "train": 92300,
+    "valid": 16619,
+    "total": 108919
+  },
+  "dpo": {
+    "total": 108919
+  },
+  "frozen_eval": 25810,
+  "hashes": {
+    "data/sft/train.jsonl": "dce92957e82e978e247ea1a8f8843394137b080d32aec1277369a775c42344b6",
+    "data/sft/valid.jsonl": "9241ebf82ab9fa02b2c60e0ccb59b7b19aa4d97b1b16a8ef1b4f639491832c5f",
+    "data/dpo/final.jsonl": "05269c4085c7dd91cd339366444b58082a7515b4701cd52b9ae914dfaa62fae7",
+    "data/eval/frozen_eval.jsonl": "a81af13476b74c1bc0eeb3019b9c25caa91271f94958ac75b05c6f8e796029b4"
+  }
+}

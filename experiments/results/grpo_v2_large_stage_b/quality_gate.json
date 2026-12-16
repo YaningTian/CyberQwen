@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "dev_truncated_ratio_le_5pct": true,
+    "finite": true,
+    "parse_rate_ge_95pct": true,
+    "reward_zero_variance_le_75pct": true,
+    "train_truncated_ratio_le_5pct": true
+  },
+  "dev": {
+    "accuracy": 0.424,
+    "count": 250,
+    "mean_length": 20.324,
+    "mean_reward": 0.5956,
+    "parse_rate": 0.992,
+    "truncated_ratio": 0.0
+  },
+  "stage": "b",
+  "status": "PASS",
+  "training": {
+    "frac_reward_zero_std_mean": 0.7436868686868687,
+    "has_non_finite": false,
+    "kl_median": 0.005321852446286357,
+    "kl_p95": 0.019691755625899532,
+    "last_step": 297,
+    "truncated_ratio_mean": 0.0008417508417508417
+  }
+}

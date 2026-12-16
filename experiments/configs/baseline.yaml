@@ -1,0 +1,8 @@
+name: baseline
+model_name_or_path: /disk/yaningtian/Qwen3-8B
+seed: 42
+do_sample: false
+temperature: 0.0
+max_new_tokens: 16
+eval_file: /disk/yaningtian/CyberQwen/data/eval/frozen_eval.jsonl
+output_dir: /disk/yaningtian/CyberQwen/experiments/results/baseline

@@ -1,0 +1,96 @@
+{
+  "baseline_security_composite": 0.7770633473772333,
+  "candidate": {
+    "C-Eval Overall": {
+      "accuracy": 0.6615540442772392,
+      "correct": 4572,
+      "count": 6911
+    },
+    "C-Eval computer_network": {
+      "accuracy": 0.7210526315789474,
+      "correct": 137,
+      "count": 190
+    },
+    "CTI-ATE": {
+      "accuracy": 0.0,
+      "correct": 0,
+      "count": 60
+    },
+    "CTI-MCQ": {
+      "accuracy": 0.7762143407864303,
+      "correct": 4027,
+      "count": 5188
+    },
+    "CTI-RCM": {
+      "accuracy": 0.4051321928460342,
+      "correct": 521,
+      "count": 1286
+    },
+    "CTI-RCM-2021": {
+      "accuracy": 0.5663531870428422,
+      "correct": 542,
+      "count": 957
+    },
+    "CTI-TAA": {
+      "accuracy": 0.0,
+      "correct": 0,
+      "count": 50
+    },
+    "CTI-VSP": {
+      "accuracy": 0.3117408906882591,
+      "correct": 308,
+      "count": 988
+    },
+    "CyberMetric": {
+      "accuracy": 0.8527504911591356,
+      "correct": 8681,
+      "count": 10180
+    }
+  },
+  "candidate_security_composite": 0.783339154508171,
+  "checks": {
+    "ceval_overall_regression_le_0_5pp": true,
+    "cti_official_task_metrics_present": true,
+    "cybermetric_not_below_sft": true,
+    "security_composite_gain_ge_1pp": false
+  },
+  "cti_bench_official": {
+    "cti-ate": {
+      "count": 60,
+      "f1": 0.06722689075630252,
+      "metric": "micro_f1",
+      "precision": 0.05044136191677175,
+      "recall": 0.10075566750629723
+    },
+    "cti-rcm": {
+      "accuracy": 0.5273279352226721,
+      "count": 988,
+      "metric": "accuracy",
+      "official_valid_only_accuracy": 0.5278622087132725,
+      "valid": 987,
+      "valid_rate": 0.9989878542510121
+    },
+    "cti-rcm-2021": {
+      "accuracy": 0.5663531870428422,
+      "count": 957,
+      "metric": "accuracy",
+      "official_valid_only_accuracy": 0.5663531870428422,
+      "valid": 957,
+      "valid_rate": 1.0
+    },
+    "cti-taa": {
+      "correct_accuracy": 0.02,
+      "count": 50,
+      "metric": "correct_and_plausible_accuracy",
+      "plausible_accuracy": 0.06
+    },
+    "cti-vsp": {
+      "count": 988,
+      "mad": 1.5071355759429157,
+      "metric": "mean_absolute_deviation",
+      "valid": 981,
+      "valid_rate": 0.992914979757085
+    }
+  },
+  "status": "FAIL"
+}

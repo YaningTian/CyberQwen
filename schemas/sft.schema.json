@@ -1,0 +1,1 @@
+{"type":"object","required":["id","messages","metadata"],"properties":{"id":{"type":"string"},"messages":{"type":"array","minItems":2},"metadata":{"type":"object","required":["source","source_id","task","license","content_hash"]}}}

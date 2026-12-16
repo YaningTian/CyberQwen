@@ -1,0 +1,27 @@
+{
+  "C-Eval Overall": {
+    "count": 6911,
+    "correct": 4081,
+    "accuracy": 0.5905078859788743
+  },
+  "C-Eval computer_network": {
+    "count": 190,
+    "correct": 124,
+    "accuracy": 0.6526315789473685
+  },
+  "CTI-MCQ": {
+    "count": 5188,
+    "correct": 3716,
+    "accuracy": 0.7162683114880494
+  },
+  "CTI-RCM": {
+    "count": 3341,
+    "correct": 0,
+    "accuracy": 0.0
+  },
+  "CyberMetric": {
+    "count": 10180,
+    "correct": 8372,
+    "accuracy": 0.8223968565815324
+  }
+}

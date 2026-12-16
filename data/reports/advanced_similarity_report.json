@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "sft_rows": 108919,
+  "eval_rows": 25810,
+  "minhash": {
+    "threshold": 0.85,
+    "initial_hits": 4737,
+    "post_remediation_hits": 0,
+    "method": "retained-set exclusion plus LSH-screened replacements"
+  },
+  "embedding": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "threshold": 0.92,
+    "initial_hits": 24,
+    "post_remediation_hits": 0,
+    "method": "FAISS HNSW screening for every replacement"
+  },
+  "remediation": {
+    "status": "PASS",
+    "removed": 4761,
+    "replacements": 4761,
+    "by_task": {
+      "general_qa": 66,
+      "math_reasoning": 25,
+      "coding": 39,
+      "science_stem": 1,
+      "chinese_knowledge": 31,
+      "writing": 1,
+      "vulnerability": 654,
+      "attack_cti": 1077,
+      "network_protocol": 714,
+      "secure_code": 408,
+      "defensive_mitigation": 265,
+      "network_system_cloud": 680,
+      "incident_soc": 468,
+      "standards_concepts": 133,
+      "dual_use_safety": 199
+    },
+    "thresholds": {
+      "minhash": 0.85,
+      "embedding": 0.92
+    }
+  }
+}

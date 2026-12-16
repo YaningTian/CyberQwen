@@ -1,0 +1,9 @@
+{
+  "accepted": 165335,
+  "rejected": 4111,
+  "reasons": {
+    "simhash": 2734,
+    "exact": 1377
+  },
+  "exact_duplicates_in_output": 0
+}

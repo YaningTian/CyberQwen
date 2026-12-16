@@ -1,0 +1,37 @@
+{
+  "schema_version": "grpo_v2.0.0-stage-b-g4-ablation",
+  "reward_version": "cyber_reward_v2.1.0",
+  "base_model": "/disk/yaningtian/Qwen3-8B",
+  "sft_adapter": "/disk/yaningtian/CyberQwen/outputs/sft_full_v2/best",
+  "gpus": {"count": 2, "backend": "gloo", "selection": "dynamic_idle"},
+  "stage_a": {
+    "num_generations": 4,
+    "per_device_train_batch_size": 2,
+    "gradient_accumulation_steps": 4,
+    "max_completion_length": 64,
+    "learning_rate": 1e-06,
+    "beta": 0.08,
+    "max_steps": 889,
+    "save_steps": 100
+  },
+  "stage_b": {
+    "num_generations": 4,
+    "per_device_train_batch_size": 1,
+    "gradient_accumulation_steps": 8,
+    "max_completion_length": 192,
+    "learning_rate": 5e-07,
+    "beta": 0.10,
+    "max_steps": 120,
+    "save_steps": 50
+  },
+  "common": {
+    "generation_eval_mode": true,
+    "loss_type": "dr_grpo",
+    "scale_rewards": false,
+    "warmup_ratio": 0.05,
+    "lr_scheduler_type": "cosine",
+    "max_grad_norm": 0.5,
+    "save_total_limit": 4,
+    "max_prompt_length": 2048
+  }
+}

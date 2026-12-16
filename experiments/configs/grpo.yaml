@@ -1,0 +1,16 @@
+model_name_or_path: /disk/yaningtian/CyberQwen/outputs/sft/best
+dataset: /disk/yaningtian/CyberQwen/data/grpo/train.jsonl
+output_dir: /disk/yaningtian/CyberQwen/outputs/grpo
+learning_rate: 5.0e-6
+num_generations: 4
+max_prompt_length: 2048
+max_completion_length: 256
+temperature: 0.8
+top_p: 0.95
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+num_train_epochs: 1
+bf16: true
+gradient_checkpointing: true
+beta: 0.04
+seed: 42

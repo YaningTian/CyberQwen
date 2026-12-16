@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "sources": [
+    {"name":"nvd","enabled":true,"format":"nvd_json_2_gzip","license":"NVD_TERMS","train_splits":["2002-2026"]},
+    {"name":"mitre_cwe","enabled":true,"format":"cwe_xml_zip","revision":"5.0","license":"CWE_TERMS"},
+    {"name":"mitre_attack","enabled":true,"format":"stix_zip","license":"ATTACK_TERMS"},
+    {"name":"capec","enabled":true,"format":"stix_zip","license":"CAPEC_TERMS"},
+    {"name":"fenrir","enabled":true,"revision":"fd7967ddda760281a2f01f4367f7b78bd128f3ec","license":"Apache-2.0"},
+    {"name":"holycyber","enabled":true,"train_splits":["train"],"excluded_splits":["val","test"],"license":"OTHER-PER-ROW"},
+    {"name":"securecode","enabled":true,"license":"CC-BY-NC-SA-4.0","usage":"personal_noncommercial"},
+    {"name":"hyvd","enabled":true,"license":"RESEARCH-SOURCE-MIXED"},
+    {"name":"ultrachat","enabled":true,"revision":"8049631c405ae6576f93f445c6b8166f76f5505a","train_splits":["train_sft"],"excluded_splits":["train_gen","test_sft","test_gen"],"license":"MIT"},
+    {"name":"sharegpt_zh","enabled":true,"license":"CC-BY-4.0"}
+  ],
+  "benchmarks": ["CyberMetric","SecBench","CTI-Bench","C-Eval","MMLU Computer Security","SecEval","RedSage-Bench","CyberSOCEval"]
+}

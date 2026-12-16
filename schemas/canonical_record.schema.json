@@ -1,0 +1,1 @@
+{"type":"object","required":["id","source","source_id","text","raw_hash"]}
