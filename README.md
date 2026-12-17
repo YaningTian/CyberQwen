@@ -51,6 +51,14 @@ SFT 的主配置是 [sft_full_v2.yaml](experiments/configs/sft_full_v2.yaml)：4
 - Stage B 在公开题上的输出可解析率更高，例如 GSM8K 从 49.36% 升至 88.55%。表中成绩同时反映答案正确性和输出格式遵循。
 - 独立中文防御集包含 20 个新编场景及其变体，共 120 题。两模型输出均可解析。Stage B 的结论准确率从 96.67% 降至 95.00%，证据 F1 从 90.00% 降至 83.47%。这组结果反映了模型在所测防御场景中的证据选择表现。
 
+## 网页对话演示
+
+这段录屏展示 CyberQwen Stage B 如何研判登录告警。第一轮区分观测事实和待核验证据，第二轮加入企业 VPN 与密码重置的信息，请模型更新判断。两轮回复均由本地模型实时生成。
+
+[![CyberQwen Stage B 网页对话视频预览](experiments/reports/cyberqwen_stage_b_chat_preview.png)](https://github.com/YaningTian/CyberQwen/raw/refs/heads/main/experiments/reports/cyberqwen_stage_b_chat.mp4)
+
+[观看或下载 MP4](https://github.com/YaningTian/CyberQwen/raw/refs/heads/main/experiments/reports/cyberqwen_stage_b_chat.mp4)
+
 ## 代码目录
 
 | 路径 | 内容 |
