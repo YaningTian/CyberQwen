@@ -34,6 +34,23 @@ SFT 的主配置是 [sft_full_v2.yaml](experiments/configs/sft_full_v2.yaml)：4
 
 以上为单次固定评测的四舍五入值，原始计数和精度见 [结果摘要](experiments/results/)。Stage B 通过项目定义的质量与晋升门槛，最终[选择报告](experiments/results/grpo_v2_large/final_report.json)选中 Stage B。该固定评测集参与了阶段选择，因此结果代表项目内比较；若要估计未参与选择的新任务表现，还需要独立终局测试。CTI-ATE micro-F1 为 6.39%，CTI-TAA 正确率为 2.00%，显示结构化情报任务仍有较大改进空间。
 
+### 扩展同协议评测
+
+2026 年 12 月，Qwen3-8B 基座与 CyberQwen Stage B（SFT 后完成两阶段 GRPO）分别完成下表的 9,453 道题。主线 SFT 检查点当前不可用，因此该列保留待补。上表为历史固定评测，数据划分与下表不同。
+
+| 评测 | 题量 | Qwen3-8B | CyberQwen SFT | CyberQwen Stage B |
+|---|---:|---:|---:|---:|
+| CyberMetric 防御子集 | 139 | 71.22% | 待补 | 84.17% |
+| C-Eval `val` | 1,346 | 40.79% | 待补 | 56.98% |
+| GSM8K `main/test` | 1,319 | 46.63% | 待补 | 70.36% |
+| BBH 零样本 | 6,511 | 10.63% | 待补 | 21.36% |
+| CISSP 练习题（ByteBar） | 18 | 77.78% | 待补 | 94.44% |
+| 独立中文防御集，结论与证据同时正确 | 120 | 76.67% | 待补 | 62.50% |
+
+- 两个模型使用相同的题目、提示和评分规则，以 4-bit NF4 加载权重、BF16 计算、零样本贪心解码。无法解析的回答计错。BBH 覆盖 27 个官方任务文件，表中是逐题微平均。CISSP 采用 ByteBar 原创练习题的 18 道防御题，覆盖 5 个领域。[BBH 官方题库](https://github.com/suzgunmirac/BIG-Bench-Hard/tree/9ee07bd481feebf959a6b59d61ea57bdcf30964d) · [ByteBar 练习题](https://huggingface.co/datasets/bytebarhq/bytebar-free-exam-questions/tree/309632db7e30f13e6f53f202cd08997d8a758ad9)
+- Stage B 在公开题上的输出可解析率更高，例如 GSM8K 从 49.36% 升至 88.55%。表中成绩同时反映答案正确性和输出格式遵循。
+- 独立中文防御集包含 20 个新编场景及其变体，共 120 题。两模型输出均可解析。Stage B 的结论准确率从 96.67% 降至 95.00%，证据 F1 从 90.00% 降至 83.47%。这组结果反映了模型在所测防御场景中的证据选择表现。
+
 ## 代码目录
 
 | 路径 | 内容 |
